@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paul Bieluchukwu Okonkwor — Researcher & Performing Artist</title>
+<meta name="description" content="Paul Bieluchukwu Okonkwor (Kr8tiv Paul) — Research Scientist at NIMR Lagos & Award-Winning Performing Artist. Movement Director · Choreographer · Bioinformatics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0d0d0d;--gold:#B8860B;--terra:#C1440E;--teal:#1A6B6B;
+  --mid:#505050;--light:#888;--border:#e0ddd8;--cream:#FAF8F5;
+  --dm:'DM Sans',sans-serif;--ds:'DM Serif Display',serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--dm);color:var(--ink);background:var(--cream);font-size:16px;line-height:1.6}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(250,248,245,0.95);backdrop-filter:blur(8px);border-bottom:0.5px solid var(--border);padding:0 32px;height:60px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{font-family:var(--ds);font-size:18px;color:var(--ink);text-decoration:none}
+.nav-logo em{color:var(--gold);font-style:italic}
+.nav-links{display:flex;gap:24px;align-items:center;list-style:none}
+.nav-links a{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--mid);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{background:var(--ink);color:#fff !important;padding:8px 18px;border-radius:2px !important;font-weight:500}
+.nav-cta:hover{background:var(--gold) !important;color:#fff !important}
+
+/* ── HERO ── */
+#hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:100px 32px 60px;border-bottom:0.5px solid var(--border)}
+.hero-eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:20px}
+#hero h1{font-family:var(--ds);font-size:clamp(42px,7vw,80px);line-height:1.0;color:var(--ink);margin-bottom:10px}
+#hero h1 em{color:var(--gold)}
+.hero-stage{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--light);margin-bottom:28px}
+.hero-tagline{font-family:var(--ds);font-size:clamp(16px,2.5vw,22px);color:var(--mid);font-style:italic;max-width:520px;margin:0 auto 36px;line-height:1.6}
+.hero-pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:40px}
+.pill{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding:8px 18px;border:0.5px solid var(--border);color:var(--mid);border-radius:2px;background:#fff}
+.pill.science{border-color:var(--teal);color:var(--teal)}
+.pill.arts{border-color:var(--gold);color:var(--gold)}
+.hero-award{display:inline-flex;align-items:center;gap:12px;background:#fff;border:0.5px solid var(--border);border-radius:4px;padding:12px 20px;margin-bottom:40px;font-size:13px;color:var(--mid)}
+.hero-award strong{display:block;color:var(--ink);font-size:14px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.btn{font-family:var(--dm);font-size:12px;letter-spacing:1px;text-transform:uppercase;padding:14px 28px;cursor:pointer;border-radius:2px;transition:all .2s;text-decoration:none;display:inline-block;font-weight:500}
+.btn-dark{background:var(--ink);color:#fff;border:none}
+.btn-dark:hover{background:var(--gold)}
+.btn-outline{background:transparent;color:var(--ink);border:0.5px solid var(--ink)}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.btn-teal{background:var(--teal);color:#fff;border:none}
+.btn-teal:hover{background:#155858}
+
+/* ── SECTIONS SHARED ── */
+section{padding:80px 32px;border-bottom:0.5px solid var(--border)}
+.sec-inner{max-width:900px;margin:0 auto}
+.sec-label{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:12px}
+.sec-label.teal{color:var(--teal)}
+h2{font-family:var(--ds);font-size:clamp(28px,4vw,42px);color:var(--ink);margin-bottom:8px}
+.sec-sub{font-size:14px;color:var(--light);margin-bottom:40px}
+.rule{width:40px;height:2px;background:var(--gold);margin-bottom:32px}
+.rule.teal{background:var(--teal)}
+
+/* ── DUAL IDENTITY SPLIT ── */
+#identity{background:#fff}
+.identity-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:0.5px solid var(--border);border-radius:4px;overflow:hidden}
+.id-panel{padding:40px 32px;background:var(--cream)}
+.id-panel.science{border-top:3px solid var(--teal)}
+.id-panel.arts{border-top:3px solid var(--gold)}
+.id-icon{font-size:32px;margin-bottom:16px}
+.id-title{font-family:var(--ds);font-size:22px;margin-bottom:8px}
+.id-sub{font-size:13px;color:var(--light);letter-spacing:1px;text-transform:uppercase;margin-bottom:16px}
+.id-body{font-size:14px;color:var(--mid);line-height:1.7;margin-bottom:20px}
+.id-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.id-tag{font-size:11px;padding:4px 10px;border-radius:2px;border:0.5px solid var(--border);color:var(--mid)}
+.id-tag.t{border-color:var(--teal);color:var(--teal)}
+.id-tag.g{border-color:var(--gold);color:var(--gold)}
+
+/* ── RESEARCH SECTION ── */
+#research{background:var(--cream)}
+.research-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.r-card{background:#fff;border:0.5px solid var(--border);border-radius:4px;padding:24px;transition:border-color .2s}
+.r-card:hover{border-color:var(--teal)}
+.r-card-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--teal);font-weight:500;margin-bottom:8px}
+.r-card h3{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:6px;line-height:1.4}
+.r-card p{font-size:13px;color:var(--mid);line-height:1.6;margin-bottom:12px}
+.r-card .r-meta{font-size:12px;color:var(--light);border-top:0.5px solid var(--border);padding-top:10px;margin-top:auto}
+.r-card a{color:var(--teal);text-decoration:none;font-size:12px;font-weight:500}
+.r-card a:hover{text-decoration:underline}
+
+/* ── PERFORMING ARTS ── */
+#arts{background:#fff}
+.arts-tabs{display:flex;gap:6px;margin-bottom:32px;flex-wrap:wrap}
+.tab-btn{font-size:11px;letter-spacing:1px;text-transform:uppercase;padding:8px 16px;border:0.5px solid var(--border);background:transparent;color:var(--mid);cursor:pointer;border-radius:2px;transition:all .2s;font-family:var(--dm)}
+.tab-btn.active,.tab-btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tab-content{display:none}
+.tab-content.active{display:block}
+.credit-row{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 0;border-bottom:0.5px solid var(--border);align-items:start}
+.credit-row:first-child{border-top:0.5px solid var(--border)}
+.cr-title{font-weight:600;font-size:14px;color:var(--ink);margin-bottom:2px}
+.cr-role{font-size:12px;color:var(--gold);font-style:italic;margin-bottom:2px}
+.cr-org{font-size:12px;color:var(--light)}
+.cr-year{font-size:12px;color:var(--light);white-space:nowrap;text-align:right}
+
+/* ── PROJECTS ── */
+#projects{background:var(--cream)}
+.projects-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.proj-card{border:0.5px solid var(--border);border-radius:4px;overflow:hidden;background:#fff;cursor:pointer;transition:all .2s}
+.proj-card:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,0,0,0.08)}
+.proj-card.featured{grid-column:1/-1}
+.proj-thumb{height:140px;display:flex;align-items:center;justify-content:center;font-size:48px;background:#0d0d0d}
+.proj-card.featured .proj-thumb{height:180px;font-size:64px}
+.proj-body{padding:20px}
+.proj-tag{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:6px}
+.proj-name{font-family:var(--ds);font-size:20px;color:var(--ink);margin-bottom:4px}
+.proj-role{font-size:12px;color:var(--light);margin-bottom:10px}
+.proj-note{font-size:13px;color:var(--mid);line-height:1.7;display:none;margin-bottom:10px}
+.proj-card.open .proj-note{display:block}
+.proj-expand{font-size:11px;color:var(--gold);letter-spacing:1px;text-transform:uppercase;cursor:pointer;font-weight:500}
+.proj-meta{font-size:11px;color:var(--light);border-top:0.5px solid var(--border);padding-top:10px;margin-top:12px}
+
+/* ── DANCE STYLES ── */
+#styles{background:#fff}
+.styles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.style-card{border:0.5px solid var(--border);border-radius:4px;padding:20px 16px;text-align:center;transition:all .2s;background:var(--cream);cursor:default}
+.style-card:hover{border-color:var(--gold);background:#fff}
+.style-icon{font-size:28px;margin-bottom:12px}
+.style-name{font-weight:600;font-size:14px;color:var(--ink);margin-bottom:4px}
+.style-level{font-size:11px;color:var(--light);letter-spacing:0.5px}
+.style-badge{display:inline-block;font-size:10px;padding:2px 8px;border-radius:10px;background:#fff5e0;color:var(--gold);font-weight:500;margin-top:6px;letter-spacing:0.5px}
+.style-badge.rare{background:#fef0ec;color:var(--terra)}
+
+/* ── CREDENTIALS ── */
+#credentials{background:var(--cream)}
+.cred-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cred-card{background:#fff;border:0.5px solid var(--border);border-radius:4px;padding:20px}
+.cred-icon{font-size:22px;margin-bottom:10px}
+.cred-title{font-weight:600;font-size:14px;color:var(--ink);margin-bottom:3px}
+.cred-org{font-size:12px;color:var(--teal);margin-bottom:3px;font-style:italic}
+.cred-year{font-size:11px;color:var(--light)}
+
+/* ── BRIEF / STATS ── */
+#brief{background:#fff}
+.brief-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-bottom:24px}
+.brief-card{background:var(--cream);border:0.5px solid var(--border);border-radius:4px;padding:18px}
+.bc-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--light);margin-bottom:6px;font-weight:500}
+.bc-value{font-size:16px;font-weight:600;color:var(--ink);line-height:1.4}
+.bc-sub{font-size:12px;color:var(--light);margin-top:3px}
+.meas-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.meas-item{background:var(--cream);border-radius:3px;padding:12px;border:0.5px solid var(--border)}
+.meas-label{font-size:10px;color:var(--light);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.meas-val{font-size:17px;font-weight:600;color:var(--ink)}
+
+/* ── CONTACT ── */
+#contact{background:var(--ink);color:#fff;text-align:center}
+#contact .sec-label{color:var(--gold)}
+#contact h2{color:#fff}
+#contact .sec-sub{color:#888}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:600px;margin:0 auto 40px}
+.contact-card{border:0.5px solid #333;border-radius:4px;padding:20px 16px;transition:border-color .2s;cursor:pointer;background:#111}
+.contact-card:hover{border-color:var(--gold)}
+.cc-icon{font-size:24px;margin-bottom:10px}
+.cc-label{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:#666;margin-bottom:6px}
+.cc-val{font-size:13px;color:#ccc;font-weight:500;word-break:break-all}
+.avail{display:inline-block;background:rgba(26,107,107,0.2);color:#4db8b8;font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:8px 24px;border-radius:2px;border:0.5px solid var(--teal);margin-bottom:32px}
+.social-row{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.social-link{color:#888;text-decoration:none;font-size:12px;letter-spacing:1px;text-transform:uppercase;transition:color .2s;padding:8px 12px;border:0.5px solid #333;border-radius:2px}
+.social-link:hover{color:var(--gold);border-color:var(--gold)}
+
+/* ── FOOTER ── */
+footer{background:#050505;color:#555;text-align:center;padding:24px 32px;font-size:12px;letter-spacing:0.5px}
+footer span{color:#333;margin:0 8px}
+
+/* ── RESPONSIVE ── */
+@media(max-width:700px){
+  nav{padding:0 16px}
+  .nav-links{gap:12px}
+  .nav-links li:not(:last-child){display:none}
+  section{padding:60px 20px}
+  .identity-grid,.research-grid,.projects-grid,.styles-grid,.cred-grid,.brief-grid,.contact-grid{grid-template-columns:1fr}
+  .proj-card.featured{grid-column:auto}
+  .meas-grid{grid-template-columns:repeat(2,1fr)}
+  #hero h1{font-size:38px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">Paul <em>Okonkwor</em></a>
+  <ul class="nav-links">
+    <li><a href="#identity">About</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#arts">Performing Arts</a></li>
+    <li><a href="#credentials">Credentials</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-eyebrow">Lagos, Nigeria · Dual Professional</div>
+  <h1>Paul Bieluchukwu<br><em>Okonkwor</em></h1>
+  <div class="hero-stage">Kr8tiv Paul</div>
+  <p class="hero-tagline">"The same mind that reads a genome choreographs a stage."</p>
+  <div class="hero-pills">
+    <span class="pill science">🔬 Research Scientist</span>
+    <span class="pill science">Bioinformatics</span>
+    <span class="pill science">NIH-Funded Study</span>
+    <span class="pill science">NIMR Lagos</span>
+    <span class="pill arts">🎭 Movement Director</span>
+    <span class="pill arts">Choreographer</span>
+    <span class="pill arts">Performing Artist</span>
+  </div>
+  <div class="hero-award">
+    <span style="font-size:24px">🏆</span>
+    <div><strong>SME 25 Under 25 Award 2024</strong>Outstanding Performing Arts · Lagos, Nigeria</div>
+  </div>
+  <div class="hero-btns">
+    <a href="#research" class="btn btn-teal">Research Profile</a>
+    <a href="#arts" class="btn btn-dark">Performing Arts</a>
+    <a href="#contact" class="btn btn-outline">Get in touch</a>
+  </div>
+</section>
+
+<!-- DUAL IDENTITY -->
+<section id="identity" style="background:#fff">
+  <div class="sec-inner">
+    <div class="sec-label">Who I Am</div>
+    <h2>Two disciplines.<br>One mind.</h2>
+    <div class="sec-sub" style="margin-bottom:40px">Graduate researcher at NIMR Lagos and award-winning performing artist — operating at full capacity in both worlds.</div>
+    <div class="identity-grid">
+      <div class="id-panel science">
+        <div class="id-icon">🔬</div>
+        <div class="id-sub">Research Scientist</div>
+        <div class="id-title">The Scientist</div>
+        <p class="id-body">Graduate Trainee and Head of Evidence-Based Reviews at the Nigerian Institute of Medical Research (NIMR), Lagos. Research Assistant on the NIH-funded I-TEST BP/Stroke study. Published author. McKinsey Fellow. Heading toward an MSc in Bioinformatics and Genomics.</p>
+        <div class="id-tags">
+          <span class="id-tag t">Bioinformatics</span>
+          <span class="id-tag t">Systematic Reviews</span>
+          <span class="id-tag t">Molecular Diagnostics</span>
+          <span class="id-tag t">Clinical Data Science</span>
+          <span class="id-tag t">Infectious Disease</span>
+        </div>
+        <a href="#research" class="btn btn-teal" style="font-size:11px;padding:10px 20px">View research →</a>
+      </div>
+      <div class="id-panel arts">
+        <div class="id-icon">🎭</div>
+        <div class="id-sub">Performing Artist</div>
+        <div class="id-title">Kr8tiv Paul</div>
+        <p class="id-body">Lagos-based Movement Director, Dancer, Actor, and Choreographer with 6+ years of professional experience across theatre, film, music video, television, and brand campaigns. 9 dance disciplines. SME 25 Under 25 Award winner 2024.</p>
+        <div class="id-tags">
+          <span class="id-tag g">Movement Director</span>
+          <span class="id-tag g">Choreographer</span>
+          <span class="id-tag g">Actor</span>
+          <span class="id-tag g">Dance Health Advocate</span>
+          <span class="id-tag g">Creative Director</span>
+        </div>
+        <a href="#arts" class="btn btn-dark" style="font-size:11px;padding:10px 20px">View performing arts →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research">
+  <div class="sec-inner">
+    <div class="sec-label teal">Research & Science</div>
+    <h2>Scientific Work</h2>
+    <div class="rule teal"></div>
+    <div class="research-grid">
+      <div class="r-card" style="border-top:3px solid var(--teal)">
+        <div class="r-card-label">Current Position</div>
+        <h3>Graduate Trainee & Head of Evidence-Based Reviews</h3>
+        <p>Nigerian Institute of Medical Research (NIMR), Lagos. Leading systematic and scoping reviews across infectious disease and public health domains.</p>
+        <div class="r-meta">NIMR Lagos · 2024–Present</div>
+      </div>
+      <div class="r-card" style="border-top:3px solid var(--teal)">
+        <div class="r-card-label">NIH-Funded Study</div>
+        <h3>I-TEST BP/Stroke Study — Research Assistant</h3>
+        <p>Music-Inspired Strategies for Blood Pressure and Stroke Prevention in Nigerian Youth-Parent Dyads. Screened 100+ participants. Enrolled 48. REDCap data management. NIHSS certified.</p>
+        <div class="r-meta">NIH Grant · Jan 2026–Present</div>
+      </div>
+      <div class="r-card">
+        <div class="r-card-label">Publication — Data in Brief, 2024</div>
+        <h3>Phylogenetic Diversity of Parkia biglobosa</h3>
+        <p>Published dataset paper in Elsevier's Data in Brief journal, 2024. Contributing to understanding of this ecologically and economically significant African tree species.</p>
+        <div class="r-meta"><a href="https://doi.org/10.1016/j.dib.2024.110146" target="_blank">doi.org/10.1016/j.dib.2024.110146 ↗</a></div>
+      </div>
+      <div class="r-card">
+        <div class="r-card-label">Under Review — BMC</div>
+        <h3>Enteric Infections — Co-authored Paper</h3>
+        <p>Co-authored manuscript currently under peer review at BMC. Addresses enteric infection epidemiology and diagnostics in the Nigerian context.</p>
+        <div class="r-meta">BMC · Under review</div>
+      </div>
+      <div class="r-card">
+        <div class="r-card-label">Education</div>
+        <h3>BSc Applied Biology & Biotechnology</h3>
+        <p>Covenant University, Ota, Nigeria. GPA: 4.09/5.0. Diplomas in Leadership Development and Entrepreneurship Development Studies.</p>
+        <div class="r-meta">Graduated April 2022</div>
+      </div>
+      <div class="r-card">
+        <div class="r-card-label">Fellowship & Membership</div>
+        <h3>McKinsey Fellowship · European Biotechnology Association</h3>
+        <p>McKinsey Fellow. Member of the European Biotechnology Association. Actively pursuing MSc in Bioinformatics and Genomics — September 2027 intake.</p>
+        <div class="r-meta">
+          <a href="https://github.com/okonkwor-paul" target="_blank">github.com/okonkwor-paul ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PERFORMING ARTS -->
+<section id="arts" style="background:#fff">
+  <div class="sec-inner">
+    <div class="sec-label">Performing Arts — Kr8tiv Paul</div>
+    <h2>Performance Credits</h2>
+    <div class="rule"></div>
+    <div class="arts-tabs">
+      <button class="tab-btn active" onclick="setTab('theatre',this)">Theatre & Stage</button>
+      <button class="tab-btn" onclick="setTab('mvideo',this)">Music Videos</button>
+      <button class="tab-btn" onclick="setTab('tv',this)">TV & Brand</button>
+      <button class="tab-btn" onclick="setTab('choreo',this)">Choreography</button>
+    </div>
+    <div class="tab-content active" id="tab-theatre">
+      <div class="credit-row"><div><div class="cr-title">I Wish I Wish — Battle of the Winds</div><div class="cr-role">Performer</div><div class="cr-org">Proud African Roots / National Theatre Lagos</div></div><div class="cr-year">2023</div></div>
+      <div class="credit-row"><div><div class="cr-title">5 Acts</div><div class="cr-role">Performer</div><div class="cr-org">Papa Omotayo & BAP Production</div></div><div class="cr-year">2024</div></div>
+      <div class="credit-row"><div><div class="cr-title">Afrogospel Night</div><div class="cr-role">Performer</div><div class="cr-org">Live Concert</div></div><div class="cr-year">2024 & 2025</div></div>
+      <div class="credit-row"><div><div class="cr-title">Can U? 15: Love Above Imperfections</div><div class="cr-role">Dancer</div><div class="cr-org">Dance Concert</div></div><div class="cr-year">2019</div></div>
+    </div>
+    <div class="tab-content" id="tab-mvideo">
+      <div class="credit-row"><div><div class="cr-title">Indeed</div><div class="cr-role">Choreographer & Dancer</div><div class="cr-org">Dolapo Martha</div></div><div class="cr-year">2023</div></div>
+      <div class="credit-row"><div><div class="cr-title">From This Moment On (FTMO)</div><div class="cr-role">Choreographer & Dancer</div><div class="cr-org">Dolapo Martha</div></div><div class="cr-year">2023</div></div>
+      <div class="credit-row"><div><div class="cr-title">Celebration</div><div class="cr-role">Asst. Choreographer & Dancer</div><div class="cr-org">Greatmantakit</div></div><div class="cr-year">2023</div></div>
+      <div class="credit-row"><div><div class="cr-title">Bounce</div><div class="cr-role">Asst. Choreographer & Dancer</div><div class="cr-org">Aigbeh the Gong ft Omebijie</div></div><div class="cr-year">2022</div></div>
+      <div class="credit-row"><div><div class="cr-title">G2DK</div><div class="cr-role">Dancer</div><div class="cr-org">Spirit of Prophecy</div></div><div class="cr-year">2022</div></div>
+      <div class="credit-row"><div><div class="cr-title">Wings</div><div class="cr-role">Dancer</div><div class="cr-org">Caleb</div></div><div class="cr-year">2022</div></div>
+      <div class="credit-row"><div><div class="cr-title">Turn Around</div><div class="cr-role">Dancer</div><div class="cr-org">Minister Enkay</div></div><div class="cr-year">2021</div></div>
+      <div class="credit-row"><div><div class="cr-title">Onyeoma</div><div class="cr-role">Dancer</div><div class="cr-org">Favour Chidi</div></div><div class="cr-year">2021</div></div>
+    </div>
+    <div class="tab-content" id="tab-tv">
+      <div class="credit-row"><div><div class="cr-title">I Wish I Wish — Battle of the Winds</div><div class="cr-role">Commercial Performer</div><div class="cr-org">TVC Communications / CNN / Channels TV</div></div><div class="cr-year">2023</div></div>
+      <div class="credit-row"><div><div class="cr-title">UBA Anniversary Commercial</div><div class="cr-role">Performer</div><div class="cr-org">United Bank for Africa</div></div><div class="cr-year">2023</div></div>
+      <div class="credit-row"><div><div class="cr-title">Budglobal Ad</div><div class="cr-role">Performer</div><div class="cr-org">Budglobal</div></div><div class="cr-year">2022</div></div>
+    </div>
+    <div class="tab-content" id="tab-choreo">
+      <div class="credit-row"><div><div class="cr-title">Still Standing</div><div class="cr-role">Movement Director / Choreographer</div><div class="cr-org">Film Production</div></div><div class="cr-year">2024–2025</div></div>
+      <div class="credit-row"><div><div class="cr-title">Hope</div><div class="cr-role">Choreographer / Co-Director / Story</div><div class="cr-org">Short Dance Film</div></div><div class="cr-year">2024</div></div>
+      <div class="credit-row"><div><div class="cr-title">Can U? 17: By His Spirit</div><div class="cr-role">Official Choreographer</div><div class="cr-org">Dance Concert</div></div><div class="cr-year">2023</div></div>
+      <div class="credit-row"><div><div class="cr-title">No Turning Back — Gaise Baba</div><div class="cr-role">Viral Choreography Creator</div><div class="cr-org">Social / Digital</div></div><div class="cr-year">2023–2024</div></div>
+      <div class="credit-row"><div><div class="cr-title">Rythmize, Energize Dance RED</div><div class="cr-role">Resident Choreographer</div><div class="cr-org">Lagos, Nigeria</div></div><div class="cr-year">Ongoing</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="sec-inner">
+    <div class="sec-label">Selected Work</div>
+    <h2>Featured Projects</h2>
+    <p class="sec-sub">Click any project to expand</p>
+    <div class="projects-grid">
+      <div class="proj-card featured" onclick="this.classList.toggle('open')" style="background:#0d0d0d">
+        <div class="proj-thumb">🎬🎭</div>
+        <div class="proj-body">
+          <div class="proj-tag" style="color:var(--gold)">Film · Movement Direction</div>
+          <div class="proj-name" style="color:#fff">Still Standing</div>
+          <div class="proj-role" style="color:#888">Movement Director / Choreographer · 2024–2025</div>
+          <div class="proj-note" style="color:#bbb">A physical language for grief — movement functioning simultaneously as realistic human behaviour and abstracted emotional architecture. The challenge was making choreography invisible: so embedded in character that no audience registers a designed body. Every gesture motivated, every stillness earned.</div>
+          <div class="proj-expand" style="color:var(--gold)">+ Read more</div>
+          <div class="proj-meta" style="color:#555;border-top-color:#222">Film Production · Lagos</div>
+        </div>
+      </div>
+      <div class="proj-card" onclick="this.classList.toggle('open')" style="background:#111">
+        <div class="proj-thumb" style="height:120px;font-size:36px">🎞️</div>
+        <div class="proj-body">
+          <div class="proj-tag" style="color:var(--gold)">Short Film</div>
+          <div class="proj-name" style="color:#fff">Hope</div>
+          <div class="proj-role" style="color:#888">Choreographer / Co-Director / Story · 2024</div>
+          <div class="proj-note" style="color:#bbb">First work as both storyteller and choreographer — responsible for narrative concept, physical language, and directorial eye simultaneously. Can dance carry a story without dialogue? It can.</div>
+          <div class="proj-expand" style="color:var(--gold)">+ Read more</div>
+          <div class="proj-meta" style="color:#555;border-top-color:#222">Short Dance Film</div>
+        </div>
+      </div>
+      <div class="proj-card" onclick="this.classList.toggle('open')">
+        <div class="proj-thumb" style="height:120px;font-size:36px;background:#f0ebe0">🎭</div>
+        <div class="proj-body">
+          <div class="proj-tag">Theatre</div>
+          <div class="proj-name">I Wish I Wish</div>
+          <div class="proj-role">Performer · National Theatre Lagos · 2023</div>
+          <div class="proj-note">National Theatre production with media coverage on TVC Communications, CNN, and Channels TV. Proud African Roots — Paul's most high-profile institutional stage credit.</div>
+          <div class="proj-expand">+ Read more</div>
+        </div>
+      </div>
+      <div class="proj-card" onclick="this.classList.toggle('open')">
+        <div class="proj-thumb" style="height:120px;font-size:36px;background:#f5f0e8">📱</div>
+        <div class="proj-body">
+          <div class="proj-tag">Viral · Digital</div>
+          <div class="proj-name">No Turning Back</div>
+          <div class="proj-role">Choreography Creator · Gaise Baba · 2023–2024</div>
+          <div class="proj-note">Viral choreography that expanded Kr8tiv Paul's audience beyond production circles into the wider public. Choreographic ideas compressed into replicable, emotionally immediate physical phrases.</div>
+          <div class="proj-expand">+ Read more</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DANCE STYLES -->
+<section id="styles" style="background:#fff">
+  <div class="sec-inner">
+    <div class="sec-label">Dance Vocabulary</div>
+    <h2>9 Disciplines · Professional Standard</h2>
+    <div class="rule"></div>
+    <div class="styles-grid">
+      <div class="style-card"><div class="style-icon">🌊</div><div class="style-name">Contemporary</div><div class="style-level">Primary discipline · 6+ years</div><div class="style-badge">Mentored</div></div>
+      <div class="style-card"><div class="style-icon">🥁</div><div class="style-name">Afrofusion</div><div class="style-level">West African roots · Global form</div><div class="style-badge">Primary</div></div>
+      <div class="style-card"><div class="style-icon">⚡</div><div class="style-name">Popping & Locking</div><div class="style-level">Mentored by BJMiah — RedBull 2× Champion</div><div class="style-badge">Mentored</div></div>
+      <div class="style-card"><div class="style-icon">🌍</div><div class="style-name">Traditional African</div><div class="style-level">Cultural foundation · Stage & ceremony</div><div class="style-badge">Cultural</div></div>
+      <div class="style-card"><div class="style-icon">💃</div><div class="style-name">Latin & Ballroom</div><div class="style-level">Formal training — Dance Deal Foundation</div><div class="style-badge">Formal</div></div>
+      <div class="style-card"><div class="style-icon">🦁</div><div class="style-name">Zulu</div><div class="style-level">Active · Performance-ready</div><div class="style-badge">Practised</div></div>
+      <div class="style-card"><div class="style-icon">👟</div><div class="style-name">Memphis Jookin</div><div class="style-level">Self-trained · Rare in Nigeria</div><div class="style-badge rare">Rare · Nigeria</div></div>
+      <div class="style-card"><div class="style-icon">🎤</div><div class="style-name">Hip-Hop</div><div class="style-level">Performance & choreography</div><div class="style-badge">Versatile</div></div>
+      <div class="style-card"><div class="style-icon">🩰</div><div class="style-name">Basic Ballet</div><div class="style-level">Formal foundation · Technique</div><div class="style-badge">Foundation</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section id="credentials">
+  <div class="sec-inner">
+    <div class="sec-label teal">Certifications & Training</div>
+    <h2>Credentials</h2>
+    <div class="rule teal"></div>
+    <div class="cred-grid">
+      <div class="cred-card"><div class="cred-icon">🎓</div><div class="cred-title">ALX Data Science Diploma</div><div class="cred-org">ALX Africa · Full-ride scholarship</div><div class="cred-year">13-month programme · Completed May 2025</div></div>
+      <div class="cred-card"><div class="cred-icon">🧪</div><div class="cred-title">CITI — Responsible Conduct of Research</div><div class="cred-org">Center for Bioethics and Research (CBR) Nigeria</div><div class="cred-year">Completed Aug 2025 · Expires Aug 2029</div></div>
+      <div class="cred-card"><div class="cred-icon">🧬</div><div class="cred-title">Introduction to Genomic Technologies</div><div class="cred-org">Johns Hopkins University / Coursera</div><div class="cred-year">Completed Aug 2022</div></div>
+      <div class="cred-card"><div class="cred-icon">🏥</div><div class="cred-title">NIH Stroke Scale (NIHSS)</div><div class="cred-org">NIH Certification · Basic Life Support (BLS)</div><div class="cred-year">Current</div></div>
+      <div class="cred-card"><div class="cred-icon">📊</div><div class="cred-title">Systematic Reviews & Meta-analyses Workshop</div><div class="cred-org">KNUST/ACSRM · Kumasi, Ghana</div><div class="cred-year">4-day hybrid · Jul–Aug 2024</div></div>
+      <div class="cred-card"><div class="cred-icon">💼</div><div class="cred-title">ALX Virtual Assistant Certificate</div><div class="cred-org">ALX Africa</div><div class="cred-year">Completed Sept 2024</div></div>
+      <div class="cred-card"><div class="cred-icon">🏆</div><div class="cred-title">SME 25 Under 25 Award</div><div class="cred-org">Outstanding Performing Arts · SME Awards Nigeria</div><div class="cred-year">2024</div></div>
+      <div class="cred-card"><div class="cred-icon">🌍</div><div class="cred-title">McKinsey Fellowship</div><div class="cred-org">McKinsey & Company</div><div class="cred-year">Current</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BRIEF & MEASUREMENTS -->
+<section id="brief" style="background:#fff">
+  <div class="sec-inner">
+    <div class="sec-label">Artist Brief</div>
+    <h2>Quick Reference</h2>
+    <div class="rule"></div>
+    <div class="brief-grid">
+      <div class="brief-card"><div class="bc-label">Full Name</div><div class="bc-value">Paul Bieluchukwu Okonkwor</div><div class="bc-sub">Stage: Kr8tiv Paul</div></div>
+      <div class="brief-card"><div class="bc-label">Age & Location</div><div class="bc-value">24 · Lagos, Nigeria</div><div class="bc-sub">Born 2001 · Available internationally</div></div>
+      <div class="brief-card"><div class="bc-label">Health Status</div><div class="bc-value">Good ✓</div><div class="bc-sub">No injury history · CPR Certified · Red Cross</div></div>
+    </div>
+    <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--light);margin-bottom:14px;font-weight:500">Performer Measurements</div>
+    <div class="meas-grid">
+      <div class="meas-item"><div class="meas-label">Height</div><div class="meas-val">6'2"</div></div>
+      <div class="meas-item"><div class="meas-label">Shoe Size</div><div class="meas-val">46/47</div></div>
+      <div class="meas-item"><div class="meas-label">Clothing</div><div class="meas-val">XXL</div></div>
+      <div class="meas-item"><div class="meas-label">Chest</div><div class="meas-val">47"</div></div>
+      <div class="meas-item"><div class="meas-label">Waist</div><div class="meas-val">43.5"</div></div>
+      <div class="meas-item"><div class="meas-label">Hip</div><div class="meas-val">52.5"</div></div>
+      <div class="meas-item"><div class="meas-label">Shoulder</div><div class="meas-val">22"</div></div>
+      <div class="meas-item"><div class="meas-label">Sleeve</div><div class="meas-val">27"</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="sec-inner">
+    <div class="sec-label">Get In Touch</div>
+    <h2>Book · Collaborate · Connect</h2>
+    <p class="sec-sub" style="margin-bottom:32px">Open for research collaborations, performance bookings,<br>choreography commissions, and international opportunities.</p>
+    <div class="avail">Available · Lagos & International · 2025</div>
+    <div class="contact-grid">
+      <div class="contact-card" onclick="window.location='mailto:kr8tiv.paul@gmail.com'">
+        <div class="cc-icon">🎭</div>
+        <div class="cc-label">Performance Bookings</div>
+        <div class="cc-val">kr8tiv.paul@gmail.com</div>
+      </div>
+      <div class="contact-card" onclick="window.location='mailto:okonkworpaul@gmail.com'">
+        <div class="cc-icon">🔬</div>
+        <div class="cc-label">Research Enquiries</div>
+        <div class="cc-val">okonkworpaul@gmail.com</div>
+      </div>
+      <div class="contact-card" onclick="window.location='tel:+2349152472577'">
+        <div class="cc-icon">📱</div>
+        <div class="cc-label">Phone / WhatsApp</div>
+        <div class="cc-val">09152472577<br>08170207577</div>
+      </div>
+    </div>
+    <div class="social-row">
+      <a href="https://instagram.com/kr8tiv.paul" class="social-link" target="_blank">📸 @kr8tiv.paul</a>
+      <a href="https://tiktok.com/@kr8tiv.paul" class="social-link" target="_blank">🎵 TikTok</a>
+      <a href="https://github.com/okonkwor-paul" class="social-link" target="_blank">💻 GitHub</a>
+      <a href="https://doi.org/10.1016/j.dib.2024.110146" class="social-link" target="_blank">📄 Publication</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Paul Bieluchukwu Okonkwor <span>·</span> Kr8tiv Paul <span>·</span> Lagos, Nigeria <span>·</span> 2025
+  <br style="margin-top:6px">
+  <span style="font-size:11px">Researcher · Performing Artist · Movement Director · Choreographer</span>
+</footer>
+
+<script>
+function setTab(name, btn) {
+  document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  btn.classList.add('active');
+}
+</script>
+</body>
+</html>
